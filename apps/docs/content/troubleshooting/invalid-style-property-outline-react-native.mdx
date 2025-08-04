@@ -1,0 +1,20 @@
+---
+title = "Invalid style property 'outline' in React Native"
+date_created = "2025-08-01T22:54:50Z"
+topics = [ "platform" ]
+keywords = [ "react-native", "outline" ]
+---
+
+If you see a warning like `Invalid style property of "outline". Please use long-form properties.` when running a React Native app, it means the `outline` shorthand isn't supported.
+
+React Native requires the long-form properties instead. Replace `outline` with:
+
+```ts
+{
+  outlineWidth: <value>,
+  outlineColor: '<color>',
+  outlineStyle: 'solid' | 'dashed' | 'dotted'
+}
+```
+
+If the outline isn't necessary, remove the property entirely. This clears the warning and keeps styles compatible with React Native.
