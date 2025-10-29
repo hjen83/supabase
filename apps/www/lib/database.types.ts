@@ -30,6 +30,24 @@ export type Database = {
         }
         Relationships: []
       }
+      email_leads: {
+        Row: {
+          id: number
+          email: string
+          created_at: string | null
+        }
+        Insert: {
+          id?: number
+          email: string
+          created_at?: string | null
+        }
+        Update: {
+          id?: number
+          email?: string
+          created_at?: string | null
+        }
+        Relationships: []
+      }
       lwx_meetups: {
         Row: {
           created_at: string | null
